@@ -149,5 +149,10 @@ async def get_metadata(entity_id: str, language: str = "en") -> Dict[str, str]:
     return {"Label": label, "Descriptions": descriptions}
 
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the MCP server."""
     server.run()
+
+
+if __name__ == "__main__":
+    main()
